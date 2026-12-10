@@ -1,15 +1,16 @@
 # Ghi nhớ nhanh (React Native Pretest)
 
 Ứng dụng ghi nhớ nhanh được xây dựng bằng React Native trên nền tảng Expo Snack. Ứng dụng cho phép nhập nội dung, nhấn **Lưu** (tự động loại bỏ khoảng trắng ở đầu và cuối, không lưu nếu nội dung rỗng hoặc chỉ chứa khoảng trắng) và nhấn **Xóa** để đưa ứng dụng về trạng thái ban đầu.
-
-- **Link Expo Snack:** https://snack.expo.dev/@ngochai0808/bai-kiem-tra-react-native-1
++ Họ và tên: Hồ Sỹ Ngọc Hải
++ Mã sinh viên: CDCNTT18B10
++ **Link Expo Snack:** https://snack.expo.dev/@ngochai0808/bai-kiem-tra-react-native-1
 
 ## Cấu trúc thư mục
 
-- `App.js`: Mã nguồn chính của ứng dụng.
-- `TRA_LOI.md`: Nội dung câu trả lời và giải thích.
-- `README.md`: Hướng dẫn sử dụng và chạy ứng dụng.
-- `evidence/`: Thư mục chứa ảnh chụp màn hình chạy thử (`Ketqua_Luu.png`, `KetQua_Xoa.png`).
++ `App.js`: Mã nguồn chính của ứng dụng.
++ `TRA_LOI.md`: Nội dung câu trả lời và giải thích.
++ `README.md`: Hướng dẫn sử dụng và chạy ứng dụng.
++ `evidence/`: Thư mục chứa ảnh chụp màn hình chạy thử (`Ketqua_Luu.png`, `KetQua_Xoa.png`).
 
 ## Cách xây dựng và chạy ứng dụng
 
